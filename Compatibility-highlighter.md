@@ -1,7 +1,7 @@
 This plugin complements the regular syntax highlighting by outlining any structures in a script that are considered to be an *issue* given the version of fish which will execute the script (the *target* version).
-You may hover the mouse over an outline to see information on the particular issue, and a hint for how to resolve it.
+You may hover the mouse over an outline to view a popup with information on the particular issue, and a hint for how to resolve it.
 
-Issues that will be outlined by default (see [Customise highlighted issues](#customise-highlighted-issues)) include:
+Issues that will be outlined by default (see [Turn off for some parts of files](#turn-off-for-some-parts-of-files)) include:
 
 - Syntax that is incompatible with the target fish version.
 - Syntax that underwent significant changes in behaviour in later fish releases (eg, how `{}` is handled in 3.0 compared to 2.7).
@@ -14,6 +14,9 @@ The target fish version for a given file is the first number found when checking
 1. [*Global version setting*](#global-fish-version). Must exist. By default, reads the version number from the system `fish` binary.
 
 **Note:** The local version setting is optional, and the global version setting has a reasonable default, so *you should not need to worry about these unless you edit and execute your scripts on different machines with different versions of fish (or which don't have fish at all)*.
+
+You can tweak the colours of the issue outlines and the display of the popup.
+See [Customise the formatting](#customise-the-formatting).
 
 Turn off for all files
 ======================
@@ -30,6 +33,18 @@ Turn off for some files
 The highlighter is active in every file except for the files in the blacklist.
 To prevent the highlighter running on a certain file, add the basename (that is, the filename with leading directory components removed) to the `highlighter_blacklist` list.
 There is currently no support for globbing characters (`*`, `?`) or regular expressions in the blacklist.
+
+Turn off for some parts of files
+================================
+
+*(Modify via [[fish settings|Settings]].)*
+All types of issues are highlighted by default.
+To disable a particular type of issue, remove it from the `compat_highlighter_types` list.
+The current issue types are:
+
+- `error`: Structure doesn't exist in target fish version.
+- `behaviour`: Structure behaves differently in target fish version than the regular syntax highlighting indicates.
+- `deprecated`: Structure is deprecated as of target fish version.
 
 Global fish version
 ===================
@@ -66,17 +81,34 @@ Example scripts using the local version setting:
 ...
 ```
 
-Customise highlighted issues
-==============================
+Customise the formatting
+========================
 
-*(Modify via [[fish settings|Settings]].)*
-All types of issues are highlighted by default.
-To disable a particular type of issue, remove it from the `compat_highlighter_types` list.
-The current issue types are:
+Outlines
+--------
 
-- `error`: Structure doesn't exist in target fish version.
-- `behaviour`: Structure behaves differently in target fish version than the regular syntax highlighting indicates.
-- `deprecated`: Structure is deprecated as of target fish version.
+The outlines for different types of issues are given by your colour scheme.
+It is quite straightforward to change the colour of the outline for a certain type of issue; refer to the official Sublime Text documentation on the topic of [customising colour schemes](https://www.sublimetext.com/docs/3/color_schemes.html#customization).
+
+The `scope` names to use in your rules to target specific outlines are as follows:
+
+| Issue type       | Scope name
+| :---------       | :---------
+| `error`          | `invalid.illegal.compatibility.error.fish`
+| `behaviour`      | `invalid.illegal.compatibility.warning.fish`
+| `deprecated`     | `invalid.deprecated.compatibility.fish`
+
+Note that your colour scheme is likely (or in the case of the defaults, definitely) defining colours for `invalid.illegal` and `invalid.deprecated` already.
+You could override those more general scopes if you wish, but you probably only want to modify the colour for these specific outlines in this specific context, in which case it's advised to use the most specific scope name possible.
+
+Popups
+------
+
+The popup which appears when you hover over an outlined issue can have its formatting modified by a [CSS global setting](https://www.sublimetext.com/docs/3/color_schemes.html#global_settings-css), but this is not trivial.
+The body has ID `compatibility_highlight`, the first two lines of the popup are a div of class `problem`, and the final line is a div of class `hint`.
+Good luck.
+
+(If there's a problem with how the popup is rendered on your system, feel free to open a new issue and we can explore a better way to fix it than local customisations.)
 
 Developing
 ==========
