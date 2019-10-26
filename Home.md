@@ -1,13 +1,18 @@
-Plugins
-=======
+User guide
+==========
 
-Formatting
---------
+- [[Settings]]
+- *Plugins*
+  - *Formatting*
+    - [[Indent and prettify]]
+  - *Highlighters*
+    - [[Compatibility highlighter]]
+    - [[Path highlighter]]
 
-- [[Indent and prettify]]
+Development
+===========
 
-Highlighters
-------------
+Information for developers and curious users.
 
-- [[Compatibility highlighter]]
-- [[Path highlighter]]
+- [[Syntax philosophy]]
+- [[Plugins]]
