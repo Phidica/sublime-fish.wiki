@@ -56,7 +56,7 @@ The version number must take the form `X[.Y[.Z]]` where components in brackets `
 If `Y` or `Z` are not specified, they are assumed to be zero.
 
 If the setting is `auto`, then the plugin will test the output of `fish --version`.
-If fish is installed in a nonstandard location on your system, then you must manually configure its install directory by setting [`fish_directory`](../Settings#fish-directory).
+If fish is installed in a nonstandard location on your system, then you must manually configure its install directory by setting [`fish_directory`](Settings#fish-directory).
 
 Local fish version
 ==================

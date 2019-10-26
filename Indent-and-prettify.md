@@ -34,4 +34,4 @@ There is currently no support for globbing characters (`*`, `?`) or regular expr
 Troubleshooting
 ===============
 
-If fish is installed in a nonstandard location on your system, then you must manually configure its install directory by setting [`fish_directory`](../Settings#fish-directory).
+If fish is installed in a nonstandard location on your system, then you must manually configure its install directory by setting [`fish_directory`](Settings#fish-directory).
