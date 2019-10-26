@@ -4,6 +4,7 @@ This list provides information on any settings not documented elsewhere.
 ***
 
 **`fish_directory`**
+<a name="fish-directory"></a>
 
 If fish is installed in a standard location, there is no need to customise this setting.
 Standard locations are:
