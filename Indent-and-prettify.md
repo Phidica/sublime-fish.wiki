@@ -25,7 +25,7 @@ There are several ways to format the active fish file:
 Run when saved
 --------------
 
-*(Modify via [fish settings](Settings).)* This feature will format a file every time you save it. 
+*(Modify via [[fish settings|Settings]].)* This feature will format a file every time you save it. 
 It is disabled by default; to enable it, set `indent_on_save` to `true`.
 
 To prevent a certain file being formatted on save, add the basename (that is, the filename with leading directory components removed) to the `indent_on_save_blacklist` list.
@@ -34,7 +34,7 @@ There is currently no support for globbing characters (`*`, `?`) or regular expr
 Troubleshooting
 ===============
 
-*(Modify via [fish settings](Settings).)* If fish is installed in an unusual way on your system, you must manually configure its install directory.
+*(Modify via [[fish settings|Settings]].)* If fish is installed in an unusual way on your system, you must manually configure its install directory.
 
 On Windows, the "usual way" fish is assumed to be installed is in the default Cygwin/MSYS2 directory with the assumption you have a 64-bit install if your system is 64-bit.
 If you installed Cygwin/MSYS2 in a custom location, or installed 32-bit on a 64-bit system, you must manually configure the fish install directory.
