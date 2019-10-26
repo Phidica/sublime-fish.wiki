@@ -55,7 +55,8 @@ The `compat_highlighter_fish_version` setting must be set to a specific fish ver
 The version number must take the form `X[.Y[.Z]]` where components in brackets `[]` are optional, `.` represents a literal period, and `X`/`Y`/`Z` are positive integers.
 If `Y` or `Z` are not specified, they are assumed to be zero.
 
-If the setting is `auto`, then the plugin will test the output of `fish --version`. The `fish` binary must be on your `PATH`, or if it is not then the `fish_directory` setting must point to the directory containing the binary.
+If the setting is `auto`, then the plugin will test the output of `fish --version`.
+If fish is installed in a nonstandard location on your system, then you must manually configure its install directory by setting [`fish_directory`](../Settings#fish-directory).
 
 Local fish version
 ==================
