@@ -22,7 +22,7 @@ Turn off for all files
 ======================
 
 *(Modify via [[fish settings|Settings]].)*
-The compatibility highlighter is enabled by default. 
+The compatibility highlighter is enabled by default.
 To disable it, remove `compatibility` from the `enabled_highlighters` list.
 To enable it again, add the string back.
 
@@ -60,7 +60,7 @@ If the setting is `auto`, then the plugin will test the output of `fish --versio
 Local fish version
 ==================
 
-A version number may be given on the first line of the file (typically within a comment, to avoid it being parsed as a command in the script). 
+A version number may be given on the first line of the file (typically within a comment, to avoid it being parsed as a command in the script).
 This will always override the global version setting.
 
 The entire line will be scanned for a string of the form `fishX[.Y[.Z]]` where components in brackets `[]` are optional, `.` represents a literal period, and `X`/`Y`/`Z` are positive integers.

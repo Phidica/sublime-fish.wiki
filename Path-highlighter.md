@@ -1,4 +1,4 @@
-This plugin underlines file paths in your scripts for visual confirmation when those files exist, in the same way that fish itself does this. 
+This plugin underlines file paths in your scripts for visual confirmation when those files exist, in the same way that fish itself does this.
 Absolute paths are understood on all platforms, as are relative paths which are taken as relative to the current location of the script file on disk.
 Paths may be quoted or unquoted.
 

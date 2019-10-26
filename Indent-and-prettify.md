@@ -25,7 +25,7 @@ There are several ways to format the active fish file:
 Run when saved
 --------------
 
-*(Modify via [[fish settings|Settings]].)* This feature will format a file every time you save it. 
+*(Modify via [[fish settings|Settings]].)* This feature will format a file every time you save it.
 It is disabled by default; to enable it, set `indent_on_save` to `true`.
 
 To prevent a certain file being formatted on save, add the basename (that is, the filename with leading directory components removed) to the `indent_on_save_blacklist` list.
