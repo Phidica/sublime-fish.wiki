@@ -34,7 +34,4 @@ There is currently no support for globbing characters (`*`, `?`) or regular expr
 Troubleshooting
 ===============
 
-*(Modify via [[fish settings|Settings]].)* If fish is installed in an unusual way on your system, you must manually configure its install directory.
-
-On Windows, the "usual way" fish is assumed to be installed is in the default Cygwin/MSYS2 directory with the assumption you have a 64-bit install if your system is 64-bit.
-If you installed Cygwin/MSYS2 in a custom location, or installed 32-bit on a 64-bit system, you must manually configure the fish install directory.
+If fish is installed in an unusual way on your system, you must manually configure its install directory. See `fish_directory` in the [[fish settings|Settings]].
