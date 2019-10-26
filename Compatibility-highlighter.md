@@ -68,13 +68,13 @@ If `Y` or `Z` are not specified, they are assumed to be zero.
 
 Example scripts using the local version setting:
 
-```
+```fish
 # fish2.7
 # Highlighter will assume fish 2.7.0
 ...
 ```
 
-```
+```fish
 #!/usr/bin/env fish3
 # Highlighter will assume fish 3.0.0
 # This approach not recommended for executable files unless a binary called fish3 exists
