@@ -110,8 +110,3 @@ The body has ID `compatibility_highlight`, the first two lines of the popup are 
 Good luck.
 
 (If there's a problem with how the popup is rendered on your system, feel free to open a new issue and we can explore a better way to fix it than local customisations.)
-
-Developing
-==========
-
-TODO: Describe the format and philosophy of the rules file.
