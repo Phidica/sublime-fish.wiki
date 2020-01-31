@@ -46,6 +46,15 @@ The current issue types are:
 - `behaviour`: Structure behaves differently in target fish version than the regular syntax highlighting indicates.
 - `deprecated`: Structure is deprecated as of target fish version.
 
+Use of the status bar
+=====================
+
+*(Modify via [[fish settings|Settings]]; see status bar explanation under [`highlighter_show_status`](Settings#highlighter-show-status).)*
+The status bar message takes the form `Fish compatibility highlighter (<info>)`.
+If there are no issues in the current document, then `<info>` will be "&#x2714;".
+If there are issues in the current document, then `<info>` will be a short list of the number of errors, behaviour warnings, and deprecations that have been identified.
+The status bar message is only "critical" (as defined by `highlighter_show_status`) in the latter case, so use this setting if you prefer that the message only appear when it has something important to tell you.
+
 Global fish version
 ===================
 

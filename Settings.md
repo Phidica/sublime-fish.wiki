@@ -38,6 +38,23 @@ This is intended for use by developers.
 
 ***
 
+**`highlighter_show_status`**
+<a name="highlighter-show-status"></a>
+
+Control what types of information from highlighters will be shown in the status bar (bottom left of the Sublime Text window).
+Each highlighter may choose whether or not to provide any status message at all.
+If a highlighter does choose to provide status messages, it can flag that a message is "critical", communicating a higher degree of importance.
+
+This setting must take one of the following values:
+
+- "always": Show all statuses (including those that are not critical).
+- "critical": Show only critical statuses.
+- "off": Show no statuses.
+
+*See documentation for individual highlighters for details of their status messages where applicable.*
+
+***
+
 **`compat_highlighter_fish_version`**
 **`compat_highlighter_types`**
 

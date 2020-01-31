@@ -25,3 +25,9 @@ Turn off for some files
 The highlighter is active in every file except for the files in the blacklist.
 To prevent the highlighter running on a certain file, add the basename (that is, the filename with leading directory components removed) to the `highlighter_blacklist` list.
 There is currently no support for globbing characters (`*`, `?`) or regular expressions in the blacklist.
+
+Use of the status bar
+=====================
+
+*(Modify via [[fish settings|Settings]]; see status bar explanation under [`highlighter_show_status`](Settings#highlighter-show-status).)*
+This plugin does not make use of the status bar.
