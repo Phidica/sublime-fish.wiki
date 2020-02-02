@@ -75,6 +75,8 @@ issues:
   ...
 ```
 
+### Structure of an issue
+
 Each issue must be identified by a unique *issue name*.
 It must have one or more scope selectors (*selector*) used to pick candidate structures from the source file.
 To have multiple scope selectors, a Python-style list is used.
@@ -89,3 +91,12 @@ If a conflict is determined (eg, the plugin is targeting fish 2.7 but the issue 
 
 For the user, hovering over the region will reveal the problem that describes what's going wrong, and the *hint* that suggests alternative code to use to resolve the conflict.
 The problem is rendered to the user according to the table at the top of the file, which maps the internal *change* type to a user-friendly string (which will be Python `format()`'ed to insert the version number).
+
+### Ordering of issues
+
+Currently it isn't possible for two regions to overlap on the same character, because frankly I think this looks bad, and extra work would be needed to decide which popup to show on hover.
+I believe it could also lead to users being confused about which problem to try and solve first, particularly when the issues are related (as they most likely are, if they're trying to highlight the exact same characters).
+
+For this reason, the order that issues appear in the list dictates the priority for showing issues which can apply to the same regions.
+Once a region has been drawn in a file, no other issue will be allowed to intersect with that region, and if one would then it is not drawn.
+In general, for cases where there are multiple issues that could coincide on the same regions, the issue which is most "serious" should must appear before the others in the list so that it will be drawn preferentially.
