@@ -47,9 +47,9 @@ If a highlighter does choose to provide status messages, it can flag that a mess
 
 This setting must take one of the following values:
 
-- "always": Show all statuses (including those that are not critical).
-- "critical": Show only critical statuses.
-- "off": Show no statuses.
+- `always`: Show all statuses (including those that are not critical).
+- `critical`: Show only critical statuses.
+- `off`: Show no statuses.
 
 *See documentation for individual highlighters for details of their status messages where applicable.*
 
