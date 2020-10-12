@@ -79,7 +79,7 @@ issues:
 
 Each issue must be identified by a unique *issue name*.
 It must have one or more scope selectors (*selector*) used to pick candidate structures from the source file.
-To have multiple scope selectors, a Python-style list is used.
+To have multiple scope selectors, a YAML list is used.
 
 The full text in the source file with the selected scope is now a candidate issue, and is tested against the given regular expression (*match*).
 Alternatively, if the expression is "true" then no testing is done and the candidate is immediately accepted.
