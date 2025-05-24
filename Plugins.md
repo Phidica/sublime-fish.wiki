@@ -66,6 +66,7 @@ changes:
 issues:
   <issue name>:
     selector: <scope OR list of scopes>
+    extend: <positive integer>            # (optional)
     match: <regex string OR boolean true>
     history:
       - change: <change type>
@@ -81,10 +82,10 @@ Each issue must be identified by a unique *issue name*.
 It must have one or more scope selectors (*selector*) used to pick candidate structures from the source file.
 To have multiple scope selectors, a YAML list is used.
 
-The full text in the source file with the selected scope is now a candidate issue, and is tested against the given regular expression (*match*).
+Each region in the source file which meets the selected scope is extended an equal number of characters in both directions if the optional *extend* key provides a positive integer.
+The text in the final sized region becomes a candidate issue, and is tested against the given regular expression (*match*).
 Alternatively, if the expression is "true" then no testing is done and the candidate is immediately accepted.
-(This is much more efficient, because we can have all the regex matching done instead during syntax parsing.
-To this end, **regex testing may be removed entirely in future**.)
+(This is much more efficient when possible, because essentially the regex matching is done during syntax parsing and therefore dramatically optimised by Sublime Text).
 
 If the candidate is accepted, then the fish version being targeted by the plugin (see [[Compatibility highlighter]]) is compared to each individual *change* of state throughout the *history* of the issue.
 If a conflict is determined (eg, the plugin is targeting fish 2.7 but the issue history indicates the structure was only added in fish 3.0) then the full extent of the structure will be highlighted.

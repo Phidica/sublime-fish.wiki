@@ -13,6 +13,7 @@ Standard locations are:
 - For Windows: `C:/cygwin/bin` or `C:/msys32/usr/bin` for 32-bit systems, `C:/cygwin64/bin` or `C:/msys64/usr/bin` for 64-bit systems.
 
 If you wish to use fish installed in any other location, set its directory here.
+This setting may be a single string or a dictionary of `platform: path` associations, where `platform` may be `"windows"`, `"linux"`, or  `"osx"`.
 On Windows, only Cygwin/MSYS2 fish installs are supported; Windows Subsystem for Linux does not seem to work.
 
 ***

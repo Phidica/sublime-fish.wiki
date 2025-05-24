@@ -42,7 +42,8 @@ All types of issues are highlighted by default.
 To disable a particular type of issue, remove it from the `compat_highlighter_types` list.
 The current issue types are:
 
-- `error`: Structure doesn't exist in target fish version.
+- `added`: Structure doesn't exist yet in target fish version.
+- `removed`: Structure doesn't exist any more in target fish version.
 - `behaviour`: Structure behaves differently in target fish version than the regular syntax highlighting indicates.
 - `deprecated`: Structure is deprecated as of target fish version.
 
@@ -104,7 +105,8 @@ The `scope` names to use in your rules to target specific outlines are as follow
 
 | Issue type       | Scope name
 | :---------       | :---------
-| `error`          | `invalid.illegal.compatibility.error.fish`
+| `added`          | `invalid.illegal.compatibility.error.fish`
+| `removed`        | `invalid.illegal.compatibility.error.fish`
 | `behaviour`      | `invalid.illegal.compatibility.warning.fish`
 | `deprecated`     | `invalid.deprecated.compatibility.fish`
 
